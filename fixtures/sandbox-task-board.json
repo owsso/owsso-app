@@ -1,0 +1,1361 @@
+{
+  "description": "Template-generated sandbox Task Board fixture (IMP-F-08, sandbox.v1).",
+  "project": {
+    "name": "Personal Sandbox",
+    "start_date": "2026-05-26",
+    "target_submit_date": "2026-06-09",
+    "current_week": 11,
+    "schedule_status": "on_track",
+    "overall_progress": 0.25
+  },
+  "milestones": [
+    {
+      "id": "sandbox_bootstrap",
+      "title": "Bootstrap",
+      "domain": "phase_discovery",
+      "week": 1,
+      "phase": "phase_discovery",
+      "planned_start": "2026-05-26",
+      "planned_end": "2026-06-01",
+      "actual_start": null,
+      "actual_end": null,
+      "drift_days": 0,
+      "is_key_milestone": false,
+      "key_milestone_label": null,
+      "subtasks": [
+        {
+          "id": "sandbox_bootstrap_001",
+          "label": "Mirror sandbox folder structure",
+          "status": "done",
+          "done": true,
+          "assignee": null,
+          "blocked_by": null,
+          "blocked_reason": null,
+          "completed_at": "2026-05-06T14:30:00.000Z",
+          "completed_by": "owsso",
+          "priority": "P1",
+          "notes": null,
+          "prompt": null,
+          "context_files": [],
+          "reference_docs": [],
+          "acceptance_criteria": [],
+          "constraints": [],
+          "depends_on": [],
+          "agent_target": null,
+          "execution_mode": "human",
+          "last_run_id": null,
+          "pipeline": null,
+          "complexity": "medium"
+        },
+        {
+          "id": "sandbox_bootstrap_002",
+          "label": "Link demo partition and tracker path",
+          "status": "todo",
+          "done": false,
+          "assignee": null,
+          "blocked_by": null,
+          "blocked_reason": null,
+          "completed_at": null,
+          "completed_by": null,
+          "priority": "P1",
+          "notes": null,
+          "prompt": null,
+          "context_files": [],
+          "reference_docs": [],
+          "acceptance_criteria": [],
+          "constraints": [],
+          "depends_on": [
+            "sandbox_bootstrap_001"
+          ],
+          "agent_target": null,
+          "execution_mode": "human",
+          "last_run_id": null,
+          "pipeline": null,
+          "complexity": "medium"
+        }
+      ],
+      "dependencies": [],
+      "notes": []
+    },
+    {
+      "id": "sandbox_experiments",
+      "title": "Experiments",
+      "domain": "phase_strategy",
+      "week": 2,
+      "phase": "phase_strategy",
+      "planned_start": "2026-06-02",
+      "planned_end": "2026-06-08",
+      "actual_start": null,
+      "actual_end": null,
+      "drift_days": 0,
+      "is_key_milestone": false,
+      "key_milestone_label": null,
+      "subtasks": [
+        {
+          "id": "experiments_002",
+          "label": "Try agent task in demo partition",
+          "status": "in_progress",
+          "done": false,
+          "assignee": null,
+          "blocked_by": null,
+          "blocked_reason": null,
+          "completed_at": null,
+          "completed_by": null,
+          "priority": "P1",
+          "notes": null,
+          "prompt": null,
+          "context_files": [],
+          "reference_docs": [],
+          "acceptance_criteria": [],
+          "constraints": [],
+          "depends_on": [
+            "sandbox_bootstrap_002"
+          ],
+          "agent_target": "codex",
+          "execution_mode": "agent",
+          "last_run_id": null,
+          "pipeline": null,
+          "complexity": "medium"
+        },
+        {
+          "id": "experiments_003",
+          "label": "Validate MCP write isolation",
+          "status": "todo",
+          "done": false,
+          "assignee": null,
+          "blocked_by": null,
+          "blocked_reason": null,
+          "completed_at": null,
+          "completed_by": null,
+          "priority": "P1",
+          "notes": null,
+          "prompt": null,
+          "context_files": [],
+          "reference_docs": [],
+          "acceptance_criteria": [],
+          "constraints": [],
+          "depends_on": [
+            "experiments_002"
+          ],
+          "agent_target": null,
+          "execution_mode": "human",
+          "last_run_id": null,
+          "pipeline": null,
+          "complexity": "medium"
+        }
+      ],
+      "dependencies": [
+        "sandbox_bootstrap"
+      ],
+      "notes": []
+    }
+  ],
+  "submission_checklist": {
+    "categories": []
+  },
+  "agents": [
+    {
+      "id": "owsso",
+      "name": "owsso",
+      "type": "human",
+      "color": "#7375d5",
+      "status": "active",
+      "permissions": [
+        "read",
+        "write"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "claude_code",
+      "name": "Claude Code",
+      "type": "orchestrator",
+      "color": "#39ae64",
+      "status": "active",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "type": "orchestrator",
+      "color": "#5ab0d6",
+      "status": "active",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "explorer",
+      "name": "Explorer",
+      "type": "sub-agent",
+      "color": "#d4962c",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "mcp",
+        "investigate"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "researcher",
+      "name": "Researcher",
+      "type": "sub-agent",
+      "color": "#a772da",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "web",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "auditor",
+      "name": "Auditor",
+      "type": "sub-agent",
+      "color": "#d16262",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "mcp",
+        "audit"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "milestone-auditor",
+      "name": "Milestone Auditor",
+      "type": "orchestrator",
+      "color": "#e38996",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp",
+        "audit"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "milestone-coherence-auditor",
+      "name": "Coherence Auditor",
+      "type": "sub-agent",
+      "parent_id": "milestone-auditor",
+      "color": "#2ba194",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "mcp",
+        "audit"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "milestone-security-auditor",
+      "name": "Security Auditor",
+      "type": "sub-agent",
+      "parent_id": "milestone-auditor",
+      "color": "#d97936",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "mcp",
+        "audit"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "milestone-ux-auditor",
+      "name": "UX Auditor",
+      "type": "sub-agent",
+      "parent_id": "milestone-auditor",
+      "color": "#23a2b7",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "mcp",
+        "audit"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "milestone-compliance-auditor",
+      "name": "Compliance Auditor",
+      "type": "sub-agent",
+      "parent_id": "milestone-auditor",
+      "color": "#caa328",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "mcp",
+        "audit"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "brand-analysis",
+      "name": "Brand Analysis",
+      "type": "sub-agent",
+      "color": "#9677db",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "brand-assessment",
+      "name": "Brand Assessment",
+      "type": "sub-agent",
+      "color": "#cf6599",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "brand-strategy",
+      "name": "Brand Strategy",
+      "type": "sub-agent",
+      "color": "#2ba194",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "color-theme-analysis",
+      "name": "Color Theme Analysis",
+      "type": "sub-agent",
+      "color": "#d4962c",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "creative-pricing",
+      "name": "Creative Pricing",
+      "type": "sub-agent",
+      "color": "#7c7ed8",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "diagnose",
+      "name": "Diagnose",
+      "type": "sub-agent",
+      "color": "#28a179",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "eagle-actions-creator",
+      "name": "Eagle Actions Creator",
+      "type": "sub-agent",
+      "color": "#d97936",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "feedback-dissector",
+      "name": "Feedback Dissector",
+      "type": "sub-agent",
+      "color": "#23a2b7",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "grill-me",
+      "name": "Grill Me",
+      "type": "sub-agent",
+      "color": "#7fb32f",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "grill-with-docs",
+      "name": "Grill With Docs",
+      "type": "sub-agent",
+      "color": "#a772da",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "handoff",
+      "name": "Handoff",
+      "type": "sub-agent",
+      "color": "#9677db",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "image-to-prompt",
+      "name": "Image To Prompt",
+      "type": "sub-agent",
+      "color": "#cf6599",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "invoice-tracker",
+      "name": "Invoice Tracker",
+      "type": "sub-agent",
+      "color": "#2ba194",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "onboarding-butler",
+      "name": "Onboarding Butler",
+      "type": "sub-agent",
+      "color": "#d4962c",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "out-of-scope",
+      "name": "Out Of Scope",
+      "type": "sub-agent",
+      "color": "#7c7ed8",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "presentation-expert",
+      "name": "Presentation Expert",
+      "type": "sub-agent",
+      "color": "#28a179",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "project-archivist",
+      "name": "Project Archivist",
+      "type": "sub-agent",
+      "color": "#d97936",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "proposal-writer",
+      "name": "Proposal Writer",
+      "type": "sub-agent",
+      "color": "#23a2b7",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "prototype",
+      "name": "Prototype",
+      "type": "sub-agent",
+      "color": "#7fb32f",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "skill-creator",
+      "name": "Skill Creator",
+      "type": "sub-agent",
+      "color": "#a772da",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "system-steward",
+      "name": "System Steward",
+      "type": "sub-agent",
+      "color": "#9677db",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "to-prd",
+      "name": "To Prd",
+      "type": "sub-agent",
+      "color": "#cf6599",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "visual-identity-analysis",
+      "name": "Visual Identity Analysis",
+      "type": "sub-agent",
+      "color": "#2ba194",
+      "status": "idle",
+      "permissions": [
+        "read",
+        "write",
+        "mcp"
+      ],
+      "last_action_at": null,
+      "session_action_count": 0
+    }
+  ],
+  "agent_log": [],
+  "schedule": {
+    "phases": [
+      {
+        "id": "phase_discovery",
+        "title": "Discovery",
+        "color": "#585CF0",
+        "start_week": 1,
+        "end_week": 1
+      },
+      {
+        "id": "phase_strategy",
+        "title": "Strategy",
+        "color": "#8A5CF0",
+        "start_week": 2,
+        "end_week": 2
+      }
+    ]
+  },
+  "review_sessions": [],
+  "qa": {
+    "groups": [
+      {
+        "id": "product_enrichment",
+        "name": "Product Enrichment",
+        "use_cases": [
+          {
+            "id": "enrich_missing_attributes",
+            "name": "Enrich products with missing attributes",
+            "task": "processBatch",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Fix my top 25 products",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "add_material_color_dimensions",
+            "name": "Add material/color/dimensions",
+            "task": "processBatch",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Add material and color data to my snowboards",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "fix_alt_text",
+            "name": "Fix alt text for SEO",
+            "task": "processBatch",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Fix alt text on all my product images",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "vision_save_attributes",
+            "name": "Vision analysis → save attributes",
+            "task": "processBatch",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Look at my product photos and fill in the details",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "score_and_fix",
+            "name": "Score catalog + fix gaps",
+            "task": "processBatch",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Score my catalog health and fix the gaps",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          }
+        ]
+      },
+      {
+        "id": "product_descriptions",
+        "name": "Product Descriptions",
+        "use_cases": [
+          {
+            "id": "rewrite_factual",
+            "name": "Rewrite to factual/structured",
+            "task": "rewriteProductDescription",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Rewrite my best seller's description to be factual",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "rewrite_seo",
+            "name": "Make SEO-friendly",
+            "task": "rewriteProductDescription",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Make The Complete Snowboard's description SEO-friendly",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "rewrite_specs",
+            "name": "Convert marketing to specs",
+            "task": "rewriteProductDescription",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Convert my product descriptions from marketing fluff to specs",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "rewrite_product_title",
+            "name": "Rewrite product titles for SEO + GEO",
+            "task": "rewriteProductTitle",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Rewrite my top 10 product titles for SEO",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          }
+        ]
+      },
+      {
+        "id": "product_creation",
+        "name": "Product Creation",
+        "use_cases": [
+          {
+            "id": "create_product_from_scratch",
+            "name": "Create product from scratch (DRAFT)",
+            "task": "createProductFromScratch",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Create a new snowboard product called The Icebreaker",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "duplicate_and_remix_product",
+            "name": "Duplicate & remix product",
+            "task": "duplicateProductFromSource",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Make a black version of The Hidden Snowboard",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "add_variants_to_product",
+            "name": "Add variants / options to product",
+            "task": "addVariantsToProduct",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Add Small, Medium, Large sizes to The Hidden Snowboard",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          }
+        ]
+      },
+      {
+        "id": "catalog_hygiene",
+        "name": "Catalog Hygiene",
+        "use_cases": [
+          {
+            "id": "assign_shopify_category",
+            "name": "Assign Shopify Category (taxonomy)",
+            "task": "assignShopifyCategory",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Assign the correct Shopify categories to all my snowboards",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "normalize_type_and_vendor",
+            "name": "Normalize product type + vendor",
+            "task": "normalizeTypeAndVendor",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Clean up my vendor names",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "bulk_tag_management",
+            "name": "Bulk tag management",
+            "task": "setProductTagsBulk",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Tag all my waterproof products with 'waterproof'",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "reorder_product_images",
+            "name": "Reorder product images (pick hero)",
+            "task": "reorderProductImages",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Make the lifestyle shot the hero for each product",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          }
+        ]
+      },
+      {
+        "id": "product_status",
+        "name": "Product Status",
+        "use_cases": [
+          {
+            "id": "change_product_status",
+            "name": "Publish / unpublish / archive products",
+            "task": "changeProductStatusBulk",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Archive products with no sales in the last 90 days",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          }
+        ]
+      },
+      {
+        "id": "collection_creation",
+        "name": "Collection Creation",
+        "use_cases": [
+          {
+            "id": "create_seasonal",
+            "name": "Create seasonal collection",
+            "task": "createCollection",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Create a Summer Sale collection with seasonal products",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "create_clearance",
+            "name": "Group clearance/dead-stock",
+            "task": "createCollection",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Create a clearance collection for products that haven't sold",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "create_new_arrivals",
+            "name": "Create New Arrivals",
+            "task": "createCollection",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Create a New Arrivals collection from products added this month",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          }
+        ]
+      },
+      {
+        "id": "collection_management",
+        "name": "Collection Management",
+        "use_cases": [
+          {
+            "id": "add_to_collection",
+            "name": "Add products to existing collection",
+            "task": "addProductsToCollection",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Add my snowboards to the Winter Sports collection",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "update_existing_collection",
+            "name": "Update existing collection (fields + image)",
+            "task": "updateCollectionFields",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Rename the Summer Sale collection to Summer Clearance",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "remove_products_from_collection",
+            "name": "Remove products from collection",
+            "task": "removeProductsFromCollection",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Remove all non-snowboard products from the Snowboards collection",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "reorder_products_in_collection",
+            "name": "Reorder products within collection",
+            "task": "reorderProductsInCollection",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Put my best sellers at the top of the Featured collection",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "convert_to_smart_collection",
+            "name": "Convert to smart collection (rules)",
+            "task": "convertCollectionToSmart",
+            "scope": "write_products",
+            "built": true,
+            "test_prompt": "Make the Waterproof collection auto-update based on the tag",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          }
+        ]
+      },
+      {
+        "id": "blog_articles",
+        "name": "Blog & Articles",
+        "use_cases": [
+          {
+            "id": "blog_topic",
+            "name": "Write topic-driven blog post",
+            "task": "createBlogPost",
+            "scope": "write_content",
+            "built": true,
+            "test_prompt": "Write a blog post about snowboard maintenance",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "blog_gift_guide",
+            "name": "Create catalog-aware gift guide",
+            "task": "createBlogPost",
+            "scope": "write_content",
+            "built": true,
+            "test_prompt": "Create a holiday gift guide based on my best sellers",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "blog_how_to",
+            "name": "Write educational how-to",
+            "task": "createBlogPost",
+            "scope": "write_content",
+            "built": true,
+            "test_prompt": "Write a how-to article about choosing the right snowboard size",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "update_existing_article",
+            "name": "Update existing blog article",
+            "task": "updateBlogArticle",
+            "scope": "write_content",
+            "built": true,
+            "test_prompt": "Update my snowboard maintenance article to link my new wax products",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          }
+        ]
+      },
+      {
+        "id": "collection_descriptions",
+        "name": "Collection Descriptions",
+        "use_cases": [
+          {
+            "id": "collection_seo_desc",
+            "name": "Write SEO descriptions for collections",
+            "task": "writeCollectionDescriptions",
+            "scope": "write_content",
+            "built": true,
+            "test_prompt": "Write SEO descriptions for all my collections",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          }
+        ]
+      },
+      {
+        "id": "seo_meta_tags",
+        "name": "SEO Meta Tags",
+        "use_cases": [
+          {
+            "id": "meta_tags_generate",
+            "name": "Generate meta titles + descriptions",
+            "task": "generateMetaTags",
+            "scope": "write_content",
+            "built": true,
+            "test_prompt": "Generate SEO meta tags for my top 10 products",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "meta_tags_sweep",
+            "name": "Bulk SEO sweep",
+            "task": "generateMetaTags",
+            "scope": "write_content",
+            "built": true,
+            "test_prompt": "Do an SEO sweep across all my products",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          }
+        ]
+      },
+      {
+        "id": "pages",
+        "name": "Pages",
+        "use_cases": [
+          {
+            "id": "create_storefront_page",
+            "name": "Create storefront page (About/Shipping/FAQ/etc)",
+            "task": "createStorefrontPage",
+            "scope": "write_content",
+            "built": true,
+            "test_prompt": "Write me a Shipping & Returns page",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "update_existing_page",
+            "name": "Update existing page",
+            "task": "updateStorefrontPage",
+            "scope": "write_content",
+            "built": true,
+            "test_prompt": "Update my About page to mention we now ship internationally",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          }
+        ]
+      },
+      {
+        "id": "structured_data",
+        "name": "Structured Data",
+        "use_cases": [
+          {
+            "id": "metaobj_size_guide",
+            "name": "Create size guides",
+            "task": "createMetaobject",
+            "scope": "app_owned",
+            "built": false,
+            "test_prompt": "Create size guides for my apparel products",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "metaobj_materials",
+            "name": "Build materials database",
+            "task": "createMetaobject",
+            "scope": "app_owned",
+            "built": false,
+            "test_prompt": "Build a materials database with care instructions",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "metaobj_ingredients",
+            "name": "Generate ingredient lists",
+            "task": "createMetaobject",
+            "scope": "app_owned",
+            "built": false,
+            "test_prompt": "Generate ingredient lists for my skincare products",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          }
+        ]
+      },
+      {
+        "id": "discount_codes",
+        "name": "Discount Codes",
+        "use_cases": [
+          {
+            "id": "discount_targeted",
+            "name": "Create targeted discount code",
+            "task": "createDiscountCode",
+            "scope": "write_discounts",
+            "built": false,
+            "test_prompt": "Create a 20% off code for my slow-moving inventory",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "discount_shipping",
+            "name": "Create free shipping code",
+            "task": "createDiscountCode",
+            "scope": "write_discounts",
+            "built": false,
+            "test_prompt": "Create a free shipping code for orders over $50",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          },
+          {
+            "id": "discount_loyalty",
+            "name": "Generate loyalty code",
+            "task": "createDiscountCode",
+            "scope": "write_discounts",
+            "built": false,
+            "test_prompt": "Generate a loyalty discount code for returning customers",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          }
+        ]
+      },
+      {
+        "id": "automatic_discounts",
+        "name": "Automatic Discounts",
+        "use_cases": [
+          {
+            "id": "discount_automatic",
+            "name": "Set up automatic discount",
+            "task": "createAutomaticDiscount",
+            "scope": "write_discounts",
+            "built": false,
+            "test_prompt": "Set up a buy-one-get-one for my summer collection",
+            "agent_status": "untested",
+            "agent_tested_at": null,
+            "agent_notes": null,
+            "operator_status": "untested",
+            "operator_tested_at": null,
+            "operator_notes": null,
+            "review_fix_id": null
+          }
+        ]
+      }
+    ]
+  }
+}

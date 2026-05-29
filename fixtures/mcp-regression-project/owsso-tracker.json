@@ -1,0 +1,152 @@
+{
+  "project": {
+    "name": "MCP Regression",
+    "start_date": "2026-05-01",
+    "target_submit_date": "2026-06-01",
+    "current_week": 1,
+    "schedule_status": "on_track",
+    "overall_progress": 0
+  },
+  "milestones": [
+    {
+      "id": "foundation",
+      "title": "Foundation",
+      "domain": "foundation",
+      "week": 1,
+      "phase": "phase_1_foundation",
+      "planned_start": "2026-05-01",
+      "planned_end": "2026-05-07",
+      "actual_start": null,
+      "actual_end": null,
+      "drift_days": 0,
+      "is_key_milestone": false,
+      "key_milestone_label": null,
+      "dependencies": [],
+      "notes": [],
+      "subtasks": [
+        {
+          "id": "foundation_001",
+          "label": "Wire tracker read path",
+          "status": "todo",
+          "done": false,
+          "assignee": null,
+          "blocked_by": null,
+          "blocked_reason": null,
+          "completed_at": null,
+          "completed_by": null,
+          "priority": "P1",
+          "notes": null,
+          "prompt": null,
+          "context_files": [],
+          "reference_docs": [],
+          "acceptance_criteria": [],
+          "constraints": [],
+          "depends_on": [],
+          "agent_target": "explorer",
+          "execution_mode": "agent",
+          "last_run_id": null,
+          "pipeline": null,
+          "complexity": "small"
+        },
+        {
+          "id": "foundation_002",
+          "label": "Validate prepare metadata on first task",
+          "status": "todo",
+          "done": false,
+          "assignee": null,
+          "blocked_by": null,
+          "blocked_reason": null,
+          "completed_at": null,
+          "completed_by": null,
+          "priority": "P1",
+          "notes": null,
+          "prompt": null,
+          "context_files": [],
+          "reference_docs": [],
+          "acceptance_criteria": [],
+          "constraints": [],
+          "depends_on": ["foundation_001"],
+          "agent_target": null,
+          "execution_mode": "human",
+          "last_run_id": null,
+          "pipeline": null,
+          "complexity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": "Delivery",
+      "domain": "ship_and_operate",
+      "week": 2,
+      "phase": "phase_6_launch",
+      "planned_start": "2026-05-08",
+      "planned_end": "2026-05-14",
+      "actual_start": null,
+      "actual_end": null,
+      "drift_days": 0,
+      "is_key_milestone": true,
+      "key_milestone_label": "Ship",
+      "dependencies": ["foundation"],
+      "notes": [],
+      "subtasks": [
+        {
+          "id": "delivery_001",
+          "label": "Run build sweep on remaining tasks",
+          "status": "todo",
+          "done": false,
+          "assignee": null,
+          "blocked_by": null,
+          "blocked_reason": null,
+          "completed_at": null,
+          "completed_by": null,
+          "priority": "P1",
+          "notes": null,
+          "prompt": null,
+          "context_files": [],
+          "reference_docs": [],
+          "acceptance_criteria": [],
+          "constraints": [],
+          "depends_on": ["foundation_002"],
+          "agent_target": "codex",
+          "execution_mode": "agent",
+          "last_run_id": null,
+          "pipeline": null,
+          "complexity": "medium"
+        }
+      ]
+    }
+  ],
+  "submission_checklist": { "categories": [] },
+  "agents": [
+    {
+      "id": "explorer",
+      "name": "Explorer",
+      "type": "subagent",
+      "color": "#585CF0",
+      "status": "idle",
+      "permissions": ["read"],
+      "last_action_at": null,
+      "session_action_count": 0
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "type": "orchestrator",
+      "color": "#14B8A6",
+      "status": "idle",
+      "permissions": ["read", "write"],
+      "last_action_at": null,
+      "session_action_count": 0
+    }
+  ],
+  "agent_log": [],
+  "schedule": {
+    "phases": [
+      { "id": "phase_1_foundation", "title": "Foundation", "color": "#585CF0", "start_week": 1, "end_week": 1 },
+      { "id": "phase_6_launch", "title": "Launch", "color": "#F59E0B", "start_week": 2, "end_week": 2 }
+    ]
+  },
+  "review_sessions": [],
+  "qa": { "use_cases": [], "groups": [] }
+}

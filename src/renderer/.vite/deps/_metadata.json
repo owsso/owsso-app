@@ -1,0 +1,70 @@
+{
+  "hash": "bfa16fd3",
+  "configHash": "8acade37",
+  "lockfileHash": "cea8196f",
+  "browserHash": "c703cc4f",
+  "optimized": {
+    "react/jsx-dev-runtime": {
+      "src": "../../../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "c30f9196",
+      "needsInterop": true
+    },
+    "react": {
+      "src": "../../../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "a56ac62f",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "b0b8d58a",
+      "needsInterop": true
+    },
+    "zustand": {
+      "src": "../../../../node_modules/zustand/esm/index.mjs",
+      "file": "zustand.js",
+      "fileHash": "79368452",
+      "needsInterop": false
+    },
+    "lucide-react": {
+      "src": "../../../../node_modules/lucide-react/dist/esm/lucide-react.mjs",
+      "file": "lucide-react.js",
+      "fileHash": "eaf2492c",
+      "needsInterop": false
+    },
+    "@dnd-kit/core": {
+      "src": "../../../../node_modules/@dnd-kit/core/dist/core.esm.js",
+      "file": "@dnd-kit_core.js",
+      "fileHash": "09cbe4ea",
+      "needsInterop": false
+    },
+    "@dnd-kit/sortable": {
+      "src": "../../../../node_modules/@dnd-kit/sortable/dist/sortable.esm.js",
+      "file": "@dnd-kit_sortable.js",
+      "fileHash": "3e8a48fe",
+      "needsInterop": false
+    },
+    "@dnd-kit/utilities": {
+      "src": "../../../../node_modules/@dnd-kit/utilities/dist/utilities.esm.js",
+      "file": "@dnd-kit_utilities.js",
+      "fileHash": "fb9634c7",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-73DADM3F": {
+      "file": "chunk-73DADM3F.js"
+    },
+    "chunk-N7EYCH57": {
+      "file": "chunk-N7EYCH57.js"
+    },
+    "chunk-BWZJ42UB": {
+      "file": "chunk-BWZJ42UB.js"
+    },
+    "chunk-3BOHBAMX": {
+      "file": "chunk-3BOHBAMX.js"
+    }
+  }
+}

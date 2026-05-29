@@ -1,0 +1,10 @@
+node_modules/
+out/
+dist/
+.playwright/
+test-results/
+playwright-report/
+.DS_Store
+*.log
+.env
+.command-center-workspace.json

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "owsso",
+    "name": "owsso",
+    "type": "human",
+    "color": "#7375d5",
+    "status": "active",
+    "permissions": [
+      "read",
+      "write"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "claude_code",
+    "name": "Claude Code",
+    "type": "orchestrator",
+    "color": "#39ae64",
+    "status": "active",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "codex",
+    "name": "Codex",
+    "type": "orchestrator",
+    "color": "#5ab0d6",
+    "status": "active",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "explorer",
+    "name": "Explorer",
+    "type": "sub-agent",
+    "color": "#d4962c",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "mcp",
+      "investigate"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "researcher",
+    "name": "Researcher",
+    "type": "sub-agent",
+    "color": "#a772da",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "web",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "auditor",
+    "name": "Auditor",
+    "type": "sub-agent",
+    "color": "#d16262",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "mcp",
+      "audit"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "milestone-auditor",
+    "name": "Milestone Auditor",
+    "type": "orchestrator",
+    "color": "#e38996",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp",
+      "audit"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "milestone-coherence-auditor",
+    "name": "Coherence Auditor",
+    "type": "sub-agent",
+    "parent_id": "milestone-auditor",
+    "color": "#2ba194",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "mcp",
+      "audit"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "milestone-security-auditor",
+    "name": "Security Auditor",
+    "type": "sub-agent",
+    "parent_id": "milestone-auditor",
+    "color": "#d97936",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "mcp",
+      "audit"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "milestone-ux-auditor",
+    "name": "UX Auditor",
+    "type": "sub-agent",
+    "parent_id": "milestone-auditor",
+    "color": "#23a2b7",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "mcp",
+      "audit"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "milestone-compliance-auditor",
+    "name": "Compliance Auditor",
+    "type": "sub-agent",
+    "parent_id": "milestone-auditor",
+    "color": "#caa328",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "mcp",
+      "audit"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "brand-analysis",
+    "name": "Brand Analysis",
+    "type": "sub-agent",
+    "color": "#9677db",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "brand-assessment",
+    "name": "Brand Assessment",
+    "type": "sub-agent",
+    "color": "#cf6599",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "brand-strategy",
+    "name": "Brand Strategy",
+    "type": "sub-agent",
+    "color": "#2ba194",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "color-theme-analysis",
+    "name": "Color Theme Analysis",
+    "type": "sub-agent",
+    "color": "#d4962c",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "creative-pricing",
+    "name": "Creative Pricing",
+    "type": "sub-agent",
+    "color": "#7c7ed8",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "diagnose",
+    "name": "Diagnose",
+    "type": "sub-agent",
+    "color": "#28a179",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "eagle-actions-creator",
+    "name": "Eagle Actions Creator",
+    "type": "sub-agent",
+    "color": "#d97936",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "feedback-dissector",
+    "name": "Feedback Dissector",
+    "type": "sub-agent",
+    "color": "#23a2b7",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "grill-me",
+    "name": "Grill Me",
+    "type": "sub-agent",
+    "color": "#7fb32f",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "grill-with-docs",
+    "name": "Grill With Docs",
+    "type": "sub-agent",
+    "color": "#a772da",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "handoff",
+    "name": "Handoff",
+    "type": "sub-agent",
+    "color": "#9677db",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "image-to-prompt",
+    "name": "Image To Prompt",
+    "type": "sub-agent",
+    "color": "#cf6599",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "invoice-tracker",
+    "name": "Invoice Tracker",
+    "type": "sub-agent",
+    "color": "#2ba194",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "onboarding-butler",
+    "name": "Onboarding Butler",
+    "type": "sub-agent",
+    "color": "#d4962c",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "out-of-scope",
+    "name": "Out Of Scope",
+    "type": "sub-agent",
+    "color": "#7c7ed8",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "presentation-expert",
+    "name": "Presentation Expert",
+    "type": "sub-agent",
+    "color": "#28a179",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "project-archivist",
+    "name": "Project Archivist",
+    "type": "sub-agent",
+    "color": "#d97936",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "proposal-writer",
+    "name": "Proposal Writer",
+    "type": "sub-agent",
+    "color": "#23a2b7",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "prototype",
+    "name": "Prototype",
+    "type": "sub-agent",
+    "color": "#7fb32f",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "skill-creator",
+    "name": "Skill Creator",
+    "type": "sub-agent",
+    "color": "#a772da",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "system-steward",
+    "name": "System Steward",
+    "type": "sub-agent",
+    "color": "#9677db",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "to-prd",
+    "name": "To Prd",
+    "type": "sub-agent",
+    "color": "#cf6599",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  },
+  {
+    "id": "visual-identity-analysis",
+    "name": "Visual Identity Analysis",
+    "type": "sub-agent",
+    "color": "#2ba194",
+    "status": "idle",
+    "permissions": [
+      "read",
+      "write",
+      "mcp"
+    ],
+    "last_action_at": null,
+    "session_action_count": 0
+  }
+]

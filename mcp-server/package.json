@@ -1,0 +1,40 @@
+{
+  "name": "owsso-os-mcp",
+  "version": "1.0.0",
+  "description": "Owsso OS MCP server and CLI",
+  "type": "module",
+  "main": "dist/index.js",
+  "license": "ISC",
+  "bin": {
+    "owsso-os": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "owsso-os",
+    "mcp",
+    "cli",
+    "tracker"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "@owsso/studio-data": "file:../packages/studio-data",
+    "@owsso/studio-types": "file:../packages/studio-types",
+    "@owsso/tracker-io": "file:../packages/tracker-io",
+    "ajv": "^8.17.1",
+    "better-sqlite3": "^12.10.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "module": "ESNext",
+    "target": "ESNext",
+    "types": ["node"]
+  },
+  "include": ["src/main/**/*", "src/preload/**/*", "templates/**/*", "electron-vite.config.ts"]
+}
